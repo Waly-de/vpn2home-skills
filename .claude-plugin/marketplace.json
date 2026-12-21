@@ -1,0 +1,16 @@
+{
+  "name": "vpn2home-skills",
+  "owner": {
+    "name": "Markus Walber"
+  },
+  "plugins": [
+    {
+      "name": "vpn2home",
+      "source": "./",
+      "description": "Fire TV mit dem eigenen Heimnetz verbinden und die Wiedergabe prüfen."
+    }
+  ],
+  "metadata": {
+    "description": "Einrichtung und Fehlerdiagnose für VPN2Home auf Fire TV."
+  }
+}
