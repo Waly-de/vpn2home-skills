@@ -4,22 +4,9 @@ Dieser Skill begleitet dich vom Gerätecheck bis zur ersten Aufnahme, die du unt
 
 Du brauchst einen kompatiblen Fire TV mit Fire OS, einen von außen erreichbaren VPN-Server zuhause und für Aufnahmen eine passende Wiedergabe-App. Die Einrichtung erfolgt auf deinen Geräten. Bei Vega OS hilft der Skill, die Grenzen des Geräts zu erkennen.
 
-## Ausprobieren
+## Anleitung
 
-In Claude Code ab Version 2.1.275 kannst du das Plugin aus diesem Repository installieren.
-
-```text
-/plugin install vpn2home --marketplace Waly-de/vpn2home-skills
-```
-
-Mit der [skills-CLI](https://www.skills.sh/docs/cli) kannst du das Paket vor der Installation auflisten.
-
-```sh
-npx skills add Waly-de/vpn2home-skills --list
-npx skills add Waly-de/vpn2home-skills --skill vpn2home
-```
-
-Alternativ kannst du den [Skill direkt lesen](skills/vpn2home/SKILL.md) oder die [Anleitung im Browser](https://vpn2home.walber.de/agents/) öffnen.
+Du kannst den [Skill hier lesen](skills/vpn2home/SKILL.md) oder die [Hilfe im Browser](https://vpn2home.walber.de/agents/) öffnen.
 
 ## Drei Fragen für den Einstieg
 

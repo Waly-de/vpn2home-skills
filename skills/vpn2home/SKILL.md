@@ -2,7 +2,7 @@
 name: vpn2home
 description: VPN2Home auf Fire TV einrichten, FRITZ!Box und Profilimport prüfen und fehlende Aufnahmen auf NAS oder Receiver eingrenzen. Guide a Fire TV user through a home VPN setup and diagnose WireGuard import, hotel Wi-Fi and playback issues.
 metadata:
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 # VPN2Home · Fire TV
 
