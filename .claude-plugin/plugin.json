@@ -2,9 +2,22 @@
   "name": "vpn2home",
   "version": "1.1.0",
   "description": "Set up VPN2Home on Fire TV, check a home WireGuard connection and troubleshoot playback from a NAS or receiver. Includes German and English guidance and optional user-approved feedback.",
-  "author": { "name": "Markus Walber", "url": "https://vpn2home.walber.de/" },
+  "author": {
+    "name": "Markus Walber",
+    "url": "https://vpn2home.walber.de/"
+  },
   "homepage": "https://vpn2home.walber.de/agents/",
   "repository": "https://github.com/Waly-de/vpn2home-skills",
   "license": "MIT",
-  "keywords": ["fire-tv", "home-network", "vpn2home", "fritzbox", "troubleshooting"]
+  "keywords": [
+    "fire-tv",
+    "home-network",
+    "vpn2home",
+    "fritzbox",
+    "troubleshooting"
+  ],
+  "displayName": "VPN2Home",
+  "supportUrl": "https://vpn2home.walber.de/hilfe/",
+  "documentationUrl": "https://vpn2home.walber.de/agents/",
+  "privacyPolicyUrl": "https://vpn2home.walber.de/datenschutz/"
 }
