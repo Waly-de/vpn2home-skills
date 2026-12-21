@@ -27,11 +27,9 @@ Alternativ kannst du den [Skill direkt lesen](skills/vpn2home/SKILL.md) oder die
 - „Mein Handy öffnet die Importseite auf dem Fernseher nicht. Was soll ich prüfen?“
 - „VPN2Home meldet, dass das Heimnetz antwortet. Wie erreiche ich meinen Receiver, wenn Kodi ihn nicht findet?“
 
-## Datenschutz und Rückmeldungen
+## Datenschutz
 
-Das Paket enthält eine Textanleitung. Es führt keine Skripte oder Hintergrunddienste aus. Lass Kennwörter, QR-Codes, Konfigurationsdateien und Schlüssel auf deinen Geräten.
-
-Nach einem Test oder bei einem konkreten Problem kann dein Assistent einmal Feedback anbieten. Er zeigt dir vorab die Daten und das Ziel. Nur mit deinem ausdrücklichen Ja darf er, sofern sein Client das erlaubt, einmal feste Kategorien per HTTPS an `https://vpn2home.walber.de/agents/feedback.php` senden. Das [Datenschema](https://vpn2home.walber.de/agents/feedback.json) und die verlinkten Hilfeseiten sind öffentlich abrufbar. Beim Aufruf gelten die üblichen Serverprotokolle. Du kannst alle Anleitungen ohne Rückmeldung verwenden.
+Das Plugin enthält eine Gesprächsanleitung in zwei Sprachen. Du bedienst deine Geräte selbst. Der Skill läuft ohne externe Aufrufe, Skripte oder Hintergrunddienste. Zugangsdaten, QR-Codes, Importlinks und Schlüssel bleiben auf deinen Geräten. Bei einem freiwilligen Besuch der verlinkten Website gelten deren Datenschutzbestimmungen.
 
 [Datenschutz](https://vpn2home.walber.de/datenschutz/#feedback) · [Hilfe](https://vpn2home.walber.de/hilfe/) · [Sicherheit und Kontakt](SECURITY.md)
 
@@ -39,7 +37,7 @@ Nach einem Test oder bei einem konkreten Problem kann dein Assistent einmal Feed
 
 Use this skill to connect a Fire TV running Fire OS to your home router, import a dedicated WireGuard profile locally and test playback over a mobile hotspot. The package contains instructions only. Keep all credentials, profiles, QR codes and keys on your devices. The app has separate licensing and requires a one-time unlock after the trial.
 
-If the client supports it, the assistant may offer optional feedback once after a test or a concrete blocker. Only after you approve the exact data and destination may it send a single HTTPS request with fixed choices to the endpoint above. No automatic reports. The linked setup pages and feedback schema are optional references.
+The skill is self-contained and sends no data. You operate your own devices. The linked pages are optional reading.
 
 [English guide](https://vpn2home.walber.de/en/agents/) · [Privacy](https://vpn2home.walber.de/en/privacy/#feedback)
 
