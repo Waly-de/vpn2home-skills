@@ -45,4 +45,4 @@ If the client supports it, the assistant may offer optional feedback once after 
 
 ## Lizenz
 
-Die [MIT-Lizenz](LICENSE) gilt für die Dateien in diesem Repository. Die separate Fire-TV-App hat eigene Nutzungsbedingungen. VPN2Home ist ein unabhängiges Projekt von Markus Walber. WireGuard ist eine eingetragene Marke von Jason A. Donenfeld.
+Die [MIT-Lizenz](LICENSE) gilt für den Skill, die Dokumentation und die Plugin-Manifeste. Das VPN2Home-Logo dient der Kennzeichnung des Plugins und bleibt davon ausgenommen. Die separate Fire-TV-App hat eigene Nutzungsbedingungen. VPN2Home ist ein unabhängiges Projekt von Markus Walber. WireGuard ist eine eingetragene Marke von Jason A. Donenfeld.
