@@ -2,7 +2,7 @@
 
 Dieser Skill begleitet dich vom Gerätecheck bis zur ersten Aufnahme, die du unterwegs abspielst. Er prüft mit dir, ob dein Fire TV und dein Router zusammenpassen, erklärt den lokalen Import eines eigenen WireGuard-Profils und hilft dir, Verbindungsfehler von Problemen mit der Wiedergabe zu unterscheiden.
 
-Du brauchst einen kompatiblen Fire TV mit Fire OS, einen von außen erreichbaren VPN-Server zuhause und für Aufnahmen eine passende Wiedergabe-App. Die Einrichtung erfolgt auf deinen Geräten. Bei Vega OS hilft der Skill, die Grenzen des Geräts zu erkennen.
+Du brauchst einen Fire TV mit Fire OS 6 oder neuer, einen von außen erreichbaren VPN-Server zuhause und für Aufnahmen eine passende Wiedergabe-App. Die Einrichtung erfolgt auf deinen Geräten. Ob dein Modell passt, klärt der Skill gleich zu Beginn.
 
 ## Anleitung
 
@@ -22,7 +22,7 @@ Das Plugin enthält eine Gesprächsanleitung in zwei Sprachen. Du bedienst deine
 
 ## English
 
-Use this skill to connect a Fire TV running Fire OS to your home router, import a dedicated WireGuard profile locally and test playback over a mobile hotspot. The package contains instructions only. Keep all credentials, profiles, QR codes and keys on your devices. The app has separate licensing and requires a one-time unlock after the trial.
+Use this skill to connect a Fire TV running Fire OS 6 or later to your home router, import a dedicated WireGuard profile locally and test playback over a mobile hotspot. The package contains instructions only. Keep all credentials, profiles, QR codes and keys on your devices. The app has separate licensing and requires a one-time unlock after the trial.
 
 The skill is self-contained and sends no data. You operate your own devices. The linked pages are optional reading.
 
